@@ -1,0 +1,3 @@
+[submodule "ros2_drive"]
+	path = ros2_drive
+	url = https://github.com/MORAI-Autonomous/MORAI-DriveExample_ROS2.git

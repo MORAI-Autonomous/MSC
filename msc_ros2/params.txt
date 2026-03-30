@@ -7,6 +7,6 @@ user_pw :
 version : v.R1.240407.0
 map : R_KR_PG_K-City
 vehicle : 2017_Kia_Niro(HEV)
-network_file : 
+network_file : ros2_network
 Sensor_file :  
 Scenario_file : 
